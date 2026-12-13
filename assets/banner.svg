@@ -1,51 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="name">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="name">
   <title id="name">Alexander — Fullstack Developer</title>
-  <defs>
-    <linearGradient id="ink" x2="1" y2=".35">
-      <stop stop-color="#090e1b"/><stop offset="1" stop-color="#141435"/>
-    </linearGradient>
-    <linearGradient id="ice">
-      <stop stop-color="#68e7ff"/><stop offset=".48" stop-color="#719bff"/><stop offset="1" stop-color="#bf8bff"/>
-    </linearGradient>
-    <linearGradient id="slash" x1="0" y1="1" x2=".6" y2="0">
-      <stop stop-color="#3471ff"/><stop offset=".65" stop-color="#68e7ff"/><stop offset="1" stop-color="#e0fcff"/>
-    </linearGradient>
-    <linearGradient id="fold" x1=".2" y1="0" x2=".7" y2="1">
-      <stop stop-color="#232795"/><stop offset=".44" stop-color="#715cff"/><stop offset="1" stop-color="#bf8bff"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop stop-color="#5545f8" stop-opacity=".46"/><stop offset="1" stop-color="#4633df" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="frame"><rect width="1200" height="320" rx="22"/></clipPath>
-    <path id="star" d="M0 -10Q1 -1 10 0Q1 1 0 10Q-1 1 -10 0Q-1 -1 0 -10"/>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="320" fill="url(#ink)"/>
-    <ellipse cx="929" cy="170" rx="378" ry="260" fill="url(#halo)"/>
-    <g transform="translate(929 160)">
-      <g fill="none" stroke="#999bff" transform="rotate(-20)">
-        <ellipse rx="364" ry="125" opacity=".12"/>
-        <ellipse rx="295" ry="91" opacity=".2"/>
-        <ellipse rx="219" ry="53" opacity=".65" stroke-width="1.6"/>
-      </g>
-      <g fill="#c6eaff">
-        <use href="#star" x="-159" y="-80"/>
-        <use href="#star" transform="translate(160 66) scale(.7)"/>
-        <circle cx="-249" cy="32" r="2"/><circle cx="-122" cy="128" r="2"/>
-        <circle cx="133" cy="-111" r="2"/><circle cx="86" cy="-61" r="1.5"/>
-      </g>
-      <!-- The slash folds back to form the right leg of the A. -->
-      <path d="M-19 -102H23L116 98H66Z" fill="url(#fold)"/>
-      <path d="M-19 -102H23L-70 98H-120Z" fill="url(#slash)"/>
-      <path d="M-120 98L-19 -102H23" fill="none" stroke="#c2fbff" stroke-width="2"/>
-      <path d="M-206 75C-196 102 -96 91 18 50S216 -47 206 -75" fill="none" stroke="url(#ice)" stroke-width="5"/>
-      <circle cx="154" cy="-14" r="16" fill="#af85ff" opacity=".15"/>
-      <circle cx="154" cy="-14" r="7" fill="#eddfff"/>
-    </g>
-    <g font-family="Arial, Helvetica, sans-serif">
-      <text x="66" y="75" font-size="24" letter-spacing="3.5" font-weight="bold" fill="#adbef3">@ALEXANDROFF1997</text>
-      <text x="60" y="182" font-size="108" font-weight="700" letter-spacing="-5" fill="#f7faff">Alexander</text>
-      <text x="65" y="254" font-size="52" font-weight="600" letter-spacing="-1" fill="url(#ice)">Fullstack Developer</text>
-    </g>
+  <rect x="1" y="1" width="1198" height="286" rx="18" fill="#101113" stroke="#303236" stroke-width="2"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="60" y="139" font-size="102" font-weight="600" letter-spacing="-5" fill="#f2f2f2">Alexander</text>
+    <text x="65" y="214" font-size="49" letter-spacing="-1" fill="#b9bbc0">Fullstack Developer</text>
+  </g>
+  <g transform="translate(945 144)">
+    <ellipse rx="194" ry="49" transform="rotate(-20)" fill="none" stroke="#52565d" stroke-width="2"/>
+    <path d="M-19 -102H23L116 98H66Z" fill="#777c84"/>
+    <path d="M-19 -102H23L-70 98H-120Z" fill="#ececec"/>
+    <path d="M-182.3 66.4A194 49 -20 0 0 182.3 -66.4" fill="none" stroke="#b6bac1" stroke-width="5"/>
+    <circle cx="182.3" cy="-66.4" r="8" fill="#f3f3f3"/>
   </g>
 </svg>

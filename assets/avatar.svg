@@ -1,45 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="743 -26 372 372" role="img" aria-labelledby="name">
-  <title id="name">Alexander · Orbit</title>
-  <defs>
-    <linearGradient id="ink" x2="1" y2=".35">
-      <stop stop-color="#090e1b"/><stop offset="1" stop-color="#141435"/>
-    </linearGradient>
-    <linearGradient id="ice">
-      <stop stop-color="#68e7ff"/><stop offset=".48" stop-color="#719bff"/><stop offset="1" stop-color="#bf8bff"/>
-    </linearGradient>
-    <linearGradient id="slash" x1="0" y1="1" x2=".6" y2="0">
-      <stop stop-color="#3471ff"/><stop offset=".65" stop-color="#68e7ff"/><stop offset="1" stop-color="#e0fcff"/>
-    </linearGradient>
-    <linearGradient id="fold" x1=".2" y1="0" x2=".7" y2="1">
-      <stop stop-color="#232795"/><stop offset=".44" stop-color="#715cff"/><stop offset="1" stop-color="#bf8bff"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop stop-color="#5545f8" stop-opacity=".46"/><stop offset="1" stop-color="#4633df" stop-opacity="0"/>
-    </radialGradient>
-    <path id="star" d="M0 -10Q1 -1 10 0Q1 1 0 10Q-1 1 -10 0Q-1 -1 0 -10"/>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="-200 -200 400 400" role="img" aria-label="Alexander · Orbit">
+  <rect x="-200" y="-200" width="400" height="400" fill="#101113"/>
   <g>
-    <rect x="743" y="-26" width="372" height="372" fill="url(#ink)"/>
-    <ellipse cx="929" cy="170" rx="378" ry="260" fill="url(#halo)"/>
-    <g transform="translate(929 160)">
-      <g fill="none" stroke="#999bff" transform="rotate(-20)">
-        <ellipse rx="364" ry="125" opacity=".12"/>
-        <ellipse rx="295" ry="91" opacity=".2"/>
-        <ellipse rx="219" ry="53" opacity=".65" stroke-width="1.6"/>
-      </g>
-      <g fill="#c6eaff">
-        <use href="#star" x="-159" y="-80"/>
-        <use href="#star" transform="translate(160 66) scale(.7)"/>
-        <circle cx="-249" cy="32" r="2"/><circle cx="-122" cy="128" r="2"/>
-        <circle cx="133" cy="-111" r="2"/><circle cx="86" cy="-61" r="1.5"/>
-      </g>
-      <!-- The slash folds back to form the right leg of the A. -->
-      <path d="M-19 -102H23L116 98H66Z" fill="url(#fold)"/>
-      <path d="M-19 -102H23L-70 98H-120Z" fill="url(#slash)"/>
-      <path d="M-120 98L-19 -102H23" fill="none" stroke="#c2fbff" stroke-width="2"/>
-      <path d="M-206 75C-196 102 -96 91 18 50S216 -47 206 -75" fill="none" stroke="url(#ice)" stroke-width="8"/>
-      <circle cx="154" cy="-14" r="16" fill="#af85ff" opacity=".15"/>
-      <circle cx="154" cy="-14" r="7" fill="#eddfff"/>
-    </g>
+    <ellipse rx="194" ry="49" transform="rotate(-20)" fill="none" stroke="#52565d" stroke-width="2"/>
+    <path d="M-19 -102H23L116 98H66Z" fill="#777c84"/>
+    <path d="M-19 -102H23L-70 98H-120Z" fill="#ececec"/>
+    <path d="M-182.3 66.4A194 49 -20 0 0 182.3 -66.4" fill="none" stroke="#b6bac1" stroke-width="5"/>
+    <circle cx="182.3" cy="-66.4" r="8" fill="#f3f3f3"/>
   </g>
 </svg>
